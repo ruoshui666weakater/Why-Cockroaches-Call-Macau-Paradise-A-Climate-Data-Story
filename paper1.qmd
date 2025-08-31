@@ -1,0 +1,136 @@
+---
+title: "Why Cockroaches Call Macau Paradise: A Climate Data Story"
+author: "Mizu"
+format:
+  html:
+    toc: false
+    number-sections: true
+  pdf:
+    toc: false
+    number-sections: true
+link-citations: true
+references:
+  - id: dsec2022
+    title: "Detailed Results of 2021 Population Census"
+    author:
+      - family: Statistics and Census Service (DSEC)
+        given: Macao SAR Government
+    issued: 2022-06-07
+    type: webpage
+    URL: www.gov.mo/en/news/270164/
+  - id: vallesUFIFAS
+    title: "German Cockroach, *Blattella germanica* (Linnaeus) (Insecta: Blattodea: Blattellidae)"
+    author:
+      - family: Valles
+        given: Steven M.
+    container-title: "UF/IFAS Extension (EDIS) Featured Creatures"
+    issued:
+      year: 2024
+    type: webpage
+    URL: edis.ifas.ufl.edu/publication/IN128
+  - id: dambach1999
+    title: "Aggregation density and longevity correlate with humidity in first-instar nymphs of the cockroach (*Blattella germanica* L., Dictyoptera)"
+    author:
+      - family: Dambach
+        given: Martin
+      - family: Goehlen
+        given: Britta
+    container-title: "Journal of Insect Physiology"
+    volume: "45"
+    issue: "5"
+    page: "423–429"
+    issued:
+      year: 1999
+    DOI: "10.1016/S0022-1910(98)00141-3"
+    type: article-journal
+  - id: meineke2013
+    title: "Urban warming drives insect pest abundance on street trees"
+    author:
+      - family: Meineke
+        given: Emily K.
+      - family: Dunn
+        given: Robert R.
+      - family: Sexton
+        given: Joseph O.
+      - family: Frank
+        given: Steven D.
+    container-title: "PLOS ONE"
+    volume: "8"
+    issue: "3"
+    page: "e59687"
+    issued:
+      year: 2013
+    DOI: "10.1371/journal.pone.0059687"
+    type: article-journal
+  - id: peterson2023
+    title: "Differential development and survival of *Blattella asahinai* and *Blattella germanica* (Blattodea: Ectobiidae) at six constant temperatures"
+    author:
+      - family: Peterson
+        given: Matthew K.
+      - family: Hu
+        given: Xue Ping
+      - family: Appel
+        given: Arthur G.
+    container-title: "Journal of Economic Entomology"
+    volume: "116"
+    issue: "5"
+    page: "1776–1786"
+    issued:
+      year: 2023
+    DOI: "10.1093/jee/toad141"
+    type: article-journal
+---
+
+### Overview
+
+This essay uses a single composite image (2×2 panel), presented below, summarizing Macau’s meteorological data (1999–2019). The four charts show: (1) yearly temperature trends, (2) seasonal temperature distribution, (3) annual rainfall, and (4) temperature vs. humidity (colored by month). I explain why **German cockroaches** (*Blattella germanica*) thrive in Macau by linking these weather patterns to established cockroach biology, focusing on temperature and humidity.
+
+> **Figure:** *Macau Weather 1999–2019*  
+> ![Macau Weather 1999–2019](macau_weather_2x2.png)
+
+## Introduction: Macau’s urban jungle and its tiny residents
+
+Macau is a compact, densely populated city, with a **population density of 20,620 persons/km²** in 2021, and even higher in some districts [@dsec2022]. This urban environment, rich in food and shelter, is ideal for the **German cockroach**, a globally synanthropic species that thrives in human structures [@vallesUFIFAS]. Macau’s outdoor climate, which likely influences indoor conditions, creates a highly favorable setting for these pests. This essay uses weather data to explore why.
+
+## Climate and cockroach biology: A perfect match
+
+The data show an **overall mean temperature of ≈ 22.77 °C**, with **summer as the warmest** and **winter the coolest** (winter mean ≈ 16.05 °C). The interannual temperature range, calculated as the difference between the warmest and coolest annual mean temperatures, is modest at ≈ 6.82 °C, indicating stable conditions year-to-year. German cockroaches develop effectively across a wide warm range, with a **lower developmental threshold of ≈ 14 °C**, below which development stalls [@peterson2023]. Macau’s coolest seasonal mean (winter ≈ 16.05 °C) remains above this threshold, supporting **year-round population persistence**, especially in heated indoor environments. Cold is a primary constraint for cockroaches, and Macau’s stable warmth, buffered by buildings, minimizes this stress [@vallesUFIFAS].
+
+*Citations:* [@peterson2023; @vallesUFIFAS]
+
+## Humidity: A key to survival
+
+The temperature–humidity scatter shows a **weak positive correlation (≈ 0.186)**, indicating that warmer months are often, but not always, associated with higher humidity. German cockroach nymphs rely on humidity for survival, as higher moisture reduces desiccation stress and improves longevity [@dambach1999]. Macau’s frequent muggy conditions, combined with indoor moisture sources (e.g., pipes, kitchens), likely maintain **reliable water balance** for cockroaches. While annual rainfall contributes to a moist urban environment, it indirectly supports indoor humidity through infrastructure like poor drainage or leaks, complementing these indoor sources.
+
+*CTOCitations:* [@dambach1999]
+
+## Urban heat and dense infrastructure
+
+Urban heat islands elevate pest abundance by warming microhabitats, such as refuse areas, that connect to indoor spaces [@meineke2013]. Macau’s high population density likely creates **interconnected building networks** (e.g., shared ducts, refuse areas), facilitating cockroach spread and recolonization after control efforts [@dsec2022]. While specific infrastructure data is unavailable, this dense urban form likely amplifies the favorable climate, providing **warm, moist harborage** for cockroaches.
+
+*Citations:* [@meineke2013; @dsec2022]
+
+## Conclusion: A cockroach haven
+
+The four panels reveal **warm, stable, and often humid conditions** in Macau, with **no extreme cold** and **seasonal warmth peaks**. These align with cockroach biology: **development above ≈ 14 °C**, **humidity-dependent survival**, and **urban warming** that enhances external microhabitats connected to indoor spaces. Combined with Macau’s dense, interconnected buildings, this outdoor climate supports **indoor microclimates** that make the city a **self-sustaining haven** for German cockroaches.
+
+## Reflection on design
+
+**Goal & audience.** This essay targets a non-technical audience—classmates, municipal staff, or residents—curious about why cockroaches persist in Macau. It translates meteorological data into ecological insights using peer-reviewed entomology.
+
+**Why these visuals.** The **2×2 dashboard** condenses key weather patterns:
+
+- **Yearly temperature trend** shows long-term stability, avoiding over-claimed trends.  
+- **Seasonal temperature distribution** aligns winter (≈ 16 °C) and overall means (≈ 22.77 °C) with biological thresholds.  
+- **Annual rainfall** serves as a proxy for environmental moisture, indirectly supporting indoor humidity.  
+- **Temperature vs. humidity** highlights the co-occurrence of warmth and moisture, despite a weak correlation.
+
+**Design choices.** I used **clear axes, consistent scales**, and **minimal color** (months only in the scatter) to focus on relationships. Annotations on the seasonal box plot highlight key temperatures, tying visuals to the narrative. I avoided linking rainfall directly to cockroach abundance, focusing on **biologically grounded claims**.
+
+**Data scope & limitations.** The dataset covers **daily aggregated weather summaries** (1999–2019) and excludes indoor microclimates, sanitation, pest control, or infestation counts. I avoid claiming specific population trends, focusing on **biologically plausible conditions**. Pest management or building maintenance could reduce cockroach abundance despite favorable climate, a factor not captured here.
+
+**Ethics & clarity.** I rely on **reputable sources** for biology and **computed weather statistics** for meteorological claims, avoiding external weather data. To maintain ethical clarity, I avoid alarmist claims about infestation severity, as no population data is available, and focus on scientifically supported explanations.
+
+\newpage
+
+## Bibliography

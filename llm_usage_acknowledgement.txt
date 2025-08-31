@@ -1,0 +1,11 @@
+Acknowledgement
+I would like to acknowledge the valuable assistance provided by various large language models (LLMs) in completing this homework. Specifically, I used the following models for different aspects of my work:
+
+Reference: References used in this work were searched with the help of GPT-5, which assisted in identifying and suggesting appropriate academic sources relevant to the analysis.
+
+Code Generation: GPT-5 was instrumental in generating the code used in the data analysis section of this homework. Its ability to provide efficient solutions for the tasks at hand was essential in the completion of the technical aspects of the project.
+
+Passage Outline and Writing: The overall structure and outline of the passage were created by the author with the assistance of various LLM models, including GPT-5 and Grok-4. The author written a primary draft of the passage, while GPT-5 helped polishing the passage.
+
+While the LLMs played a crucial role in helping to structure and generate content, all interpretations and conclusions drawn from the analysis are my own. I take full responsibility for the accuracy and integrity of the final work presented.
+
